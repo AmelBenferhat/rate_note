@@ -1,7 +1,5 @@
 import pytest
 from rate_note import rate_note
-def test_rate_note_12_returns_good():
-    assert rate_note(12)=="good"
-
-
-
+@pytest.mark.parametrize("note", [12,11])
+def test_rate_note_unsuccessful(note):
+    assert rate_note(note) == "good"
