@@ -1,5 +1,5 @@
 from rate_note import rate_note
 
-def test_rate_note_9_returns_unsuccessful():
-    assert rate_note(9)=="unsuccessful"
+def test_rate_note_10_returns_accaptable():
+    assert rate_note(10)=="accaptable"
 
