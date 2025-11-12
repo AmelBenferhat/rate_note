@@ -1,4 +1,4 @@
 def rate_note(note:int)->str:
-  if note ==9:
+  if note ==8 or note ==9 :
       return"unsuccessful"
   return "accaptable"
