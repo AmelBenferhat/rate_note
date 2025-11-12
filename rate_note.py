@@ -1,5 +1,5 @@
 def rate_note(note:int)->str:
-  if note == 14:
+  if note == 14 or note ==15:
       return "very good"
   if note ==12 :
     return "good"
