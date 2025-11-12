@@ -1,10 +1,12 @@
-def rate_note(note:int)->str:
-  if note == 17 or note ==18 or note ==19 or note ==20:
-    return "excellent"
-  if note == 14 or note ==15:
-      return "very good"
-  if note ==12 :
-    return "good"
-  if note ==8 or note ==9 :
-      return"unsuccessful"
-  return "accaptable"
+def rate_note(note: int) -> str:
+    if  note < 10:
+        return "unsuccessful"
+    if 10 <= note < 12:
+        return "acceptable"
+    if 12 <= note < 14:
+        return "good"
+    if 14 <= note < 16:
+        return "very good"
+    if 16 <= note <= 20:
+        return "excellent"
+    return "invalid note"
